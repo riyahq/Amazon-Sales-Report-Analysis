@@ -81,12 +81,4 @@ Key findings from the analysis:
 - *Project*: Amazon Sales Report Analysis  
 - *Role*: Data Analyst Intern  
 
----
 
-## 📂 Repository Structure
-```bash
-├── data/                  # Raw & cleaned datasets
-├── notebooks/             # Jupyter notebooks for analysis
-├── dashboard/             # Power BI dashboard files
-├── outputs/               # Insights, charts, reports
-├── README.md              # Project documentation
